@@ -67,6 +67,12 @@ export function Navbar({ cartCount, onOpenCart, onFilterSelect }: NavbarProps) {
           >
             Compare
           </a>
+          <a
+            href="#visit-us"
+            className="text-sm font-medium text-[#0B0C0E]/75 transition-colors hover:text-[#0B0C0E]"
+          >
+            Visit Us
+          </a>
         </nav>
 
         {/* Actions */}
@@ -126,6 +132,13 @@ export function Navbar({ cartCount, onOpenCart, onFilterSelect }: NavbarProps) {
               className="py-1.5 text-sm font-medium text-[#0B0C0E]"
             >
               Compare Models
+            </a>
+            <a
+              href="#visit-us"
+              onClick={() => handleNavClick()}
+              className="py-1.5 text-sm font-medium text-[#0B0C0E]"
+            >
+              Visit Us
             </a>
           </div>
         </div>

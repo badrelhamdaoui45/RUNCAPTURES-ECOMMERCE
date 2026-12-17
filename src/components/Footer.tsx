@@ -109,6 +109,11 @@ export function Footer() {
                   </a>
                 </li>
                 <li>
+                  <a href="#visit-us" className="hover:text-white">
+                    Flagship Stores
+                  </a>
+                </li>
+                <li>
                   <span className="text-white/60">2-Year Warranty</span>
                 </li>
                 <li>

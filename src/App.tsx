@@ -8,6 +8,7 @@ import { Hero } from './components/Hero';
 import { Navbar } from './components/Navbar';
 import { type CategoryFilter, ProductCatalog } from './components/ProductCatalog';
 import { ProductDetailModal } from './components/ProductDetailModal';
+import { VisitUsSection } from './components/VisitUsSection';
 import { PRODUCTS } from './data/products';
 import type { CartItem, Product, WatchVariant } from './types';
 
@@ -149,6 +150,8 @@ export function App() {
             handleAddToCart(watch, watch.variants[0], watch.sizes[0])
           }
         />
+
+        <VisitUsSection />
       </main>
 
       <Footer />
