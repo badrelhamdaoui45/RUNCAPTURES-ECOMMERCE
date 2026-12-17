@@ -59,6 +59,7 @@ const BOUTIQUES: BoutiqueLocation[] = [
 
 export function VisitUsSection() {
   const [selectedCityId, setSelectedCityId] = useState<string>(BOUTIQUES[0].id);
+  const [storeView, setStoreView] = useState<'exterior' | 'interior'>('exterior');
   const [showBooking, setShowBooking] = useState(false);
   const [watchInterest, setWatchInterest] = useState('RC-01 APEX ($449)');
   const [timeSlot, setTimeSlot] = useState('Morning · 10:00');
@@ -120,16 +121,51 @@ export function VisitUsSection() {
           <div className="lg:col-span-7">
             <div className="relative overflow-hidden rounded-3xl border border-black/10 bg-[#EFECE6] shadow-sm">
               <img
-                src="/images/flagship-store.jpg"
-                alt="RUN CAPTURES flagship physical boutique showcasing RC-01 and RC-02 running watches"
-                className="aspect-[16/11] w-full object-cover"
+                src={
+                  storeView === 'exterior'
+                    ? '/images/store-outdoor.jpg'
+                    : '/images/flagship-store.jpg'
+                }
+                alt={
+                  storeView === 'exterior'
+                    ? 'RUN CAPTURES outdoor flagship storefront showing architectural fascia signage and window watch displays'
+                    : 'RUN CAPTURES flagship interior fitting gallery showcasing RC-01 and RC-02 running watches'
+                }
+                className="aspect-[16/11] w-full object-cover transition-opacity duration-300"
                 loading="lazy"
               />
-              <div className="absolute bottom-4 left-4 flex items-center gap-2 rounded-full border border-white/25 bg-[#0B0C0E]/85 px-3.5 py-1.5 text-xs font-medium text-white backdrop-blur-md">
-                <span className="h-2 w-2 rounded-full bg-emerald-400" />
-                <span>
-                  {activeBoutique.city} Store &middot; {activeBoutique.label}
-                </span>
+              <div className="absolute right-4 bottom-4 left-4 flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 rounded-full border border-white/25 bg-[#0B0C0E]/85 px-3.5 py-1.5 text-xs font-medium text-white backdrop-blur-md">
+                  <span className="h-2 w-2 rounded-full bg-emerald-400" />
+                  <span>
+                    {activeBoutique.city} Store &middot; {activeBoutique.label}
+                  </span>
+                </div>
+
+                <div className="inline-flex rounded-full border border-white/25 bg-[#0B0C0E]/85 p-1 backdrop-blur-md">
+                  <button
+                    type="button"
+                    onClick={() => setStoreView('exterior')}
+                    className={`rounded-full px-3 py-1 text-[11px] font-semibold transition-colors cursor-pointer ${
+                      storeView === 'exterior'
+                        ? 'bg-[#FF4D00] text-white'
+                        : 'text-white/75 hover:text-white'
+                    }`}
+                  >
+                    Storefront
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setStoreView('interior')}
+                    className={`rounded-full px-3 py-1 text-[11px] font-semibold transition-colors cursor-pointer ${
+                      storeView === 'interior'
+                        ? 'bg-[#FF4D00] text-white'
+                        : 'text-white/75 hover:text-white'
+                    }`}
+                  >
+                    Inside Lab
+                  </button>
+                </div>
               </div>
             </div>
           </div>
@@ -312,3 +348,4 @@ export function VisitUsSection() {
     </section>
   );
 }
+
