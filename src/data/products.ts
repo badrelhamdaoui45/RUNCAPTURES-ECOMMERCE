@@ -1,0 +1,276 @@
+import type { Product } from '../types';
+
+export const PRODUCTS: Product[] = [
+  {
+    id: 'rc-01-apex',
+    slug: 'rc-01-apex',
+    name: 'RC-01 APEX',
+    subtitle: 'Titanium Dual-Band Marathon Watch',
+    category: 'watches',
+    badge: 'Flagship',
+    price: 449,
+    weightGrams: 39,
+    batteryHours: '45 hrs GPS',
+    description:
+      'Built for marathon blocks and sub-3 pursuits. A Grade 5 titanium bezel houses dual-frequency L1+L5 satellite tracking and a sapphire crystal lens—at just 39 grams on the wrist.',
+    highlights: [
+      'Grade 5 brushed titanium bezel with sapphire lens',
+      'Dual-band L1+L5 GNSS locks in under 1.5 seconds',
+      '45 hours continuous multi-band GPS · 18 days daily',
+      'Optical Pulse Ox & HRV recovery readiness engine',
+    ],
+    specs: [
+      { label: 'Weight', value: '39 g (with nylon loop)' },
+      { label: 'Case Size', value: '45 × 45 × 11.2 mm' },
+      { label: 'Bezel & Lens', value: 'Titanium Grade 5 · Sapphire' },
+      { label: 'Display', value: '1.3" LTPO AMOLED (1200 nits)' },
+      { label: 'GNSS', value: 'Dual-Band L1+L5 All-Systems' },
+      { label: 'Water Rating', value: '10 ATM / 100 meters' },
+    ],
+    inBox: [
+      'RC-01 APEX Watch',
+      'Perforated Fluoroelastomer Race Strap',
+      'Braided Magnetic USB-C Puck',
+      'Calibration & Quickstart Card',
+    ],
+    variants: [
+      {
+        id: 'obsidian-signal',
+        name: 'Obsidian Titanium / Signal Loop',
+        swatchHex: '#18191D',
+        secondaryHex: '#FF4D00',
+        image: '/images/hero-apex.jpg',
+      },
+      {
+        id: 'raw-titanium',
+        name: 'Raw Titanium / Alpine Slate',
+        swatchHex: '#8E8E88',
+        secondaryHex: '#4F574A',
+        image: '/images/watch-trail.jpg',
+      },
+      {
+        id: 'stealth-carbon',
+        name: 'Stealth DLC / Carbon Weave',
+        swatchHex: '#252629',
+        secondaryHex: '#3A3B3F',
+        image: '/images/watch-pace.jpg',
+      },
+    ],
+    sizes: ['S/M (135–180mm)', 'M/L (165–215mm)'],
+  },
+  {
+    id: 'rc-01-pace',
+    slug: 'rc-01-pace',
+    name: 'RC-01 PACE',
+    subtitle: 'Featherweight Tempo & Track Watch',
+    category: 'watches',
+    badge: 'Best Seller',
+    price: 299,
+    weightGrams: 34,
+    batteryHours: '32 hrs GPS',
+    description:
+      'Zero distraction on track intervals and daily miles. Fiber-reinforced carbon-polymer chassis, tactile lap crown, and crisp real-time pace zoning with zero wrist bulk.',
+    highlights: [
+      'Ultra-light 34g carbon-composite housing',
+      'Dedicated Track Mode with 400m lane precision',
+      '32 hours full GPS · 14 days daily wear',
+      'Instant Strava, TrainingPeaks & Apple Health sync',
+    ],
+    specs: [
+      { label: 'Weight', value: '34 g (with aero nylon loop)' },
+      { label: 'Case Size', value: '42 × 42 × 10.6 mm' },
+      { label: 'Bezel & Lens', value: 'Carbon Composite · Gorilla Glass DX' },
+      { label: 'Display', value: '1.2" High-Contrast AMOLED' },
+      { label: 'GNSS', value: 'Multi-GNSS GPS/GLONASS/Galileo' },
+      { label: 'Water Rating', value: '5 ATM / 50 meters' },
+    ],
+    inBox: [
+      'RC-01 PACE Watch',
+      '22mm Aero Nylon Loop',
+      'Magnetic USB-C Charging Cable',
+      'Quickstart Guide',
+    ],
+    variants: [
+      {
+        id: 'carbon-black',
+        name: 'Carbon Black / Charcoal Nylon',
+        swatchHex: '#1E2024',
+        image: '/images/watch-pace.jpg',
+      },
+      {
+        id: 'obsidian-orange',
+        name: 'Matte Slate / Signal Keeper',
+        swatchHex: '#2B2D31',
+        secondaryHex: '#FF4D00',
+        image: '/images/hero-apex.jpg',
+      },
+    ],
+    sizes: ['S/M (135–180mm)', 'M/L (165–215mm)'],
+  },
+  {
+    id: 'rc-02-trail',
+    slug: 'rc-02-trail',
+    name: 'RC-02 TRAIL PRO',
+    subtitle: 'Alpine Endurance & Offline Topo GPS',
+    category: 'watches',
+    badge: 'Ultra Spec',
+    price: 549,
+    weightGrams: 48,
+    batteryHours: '90 hrs GPS',
+    description:
+      'Engineered for 100-mile mountain traverses and technical ridgelines. Global offline contour maps, barometric storm alerts, and a glove-friendly knurled titanium crown.',
+    highlights: [
+      '90 hours GPS autonomy with solar-assisted bezel',
+      'Preloaded global offline topographic & trail maps',
+      'Barometric altimeter, 3-axis compass & grade-adjusted pace',
+      'Oversized knurled crown for cold-weather gloves',
+    ],
+    specs: [
+      { label: 'Weight', value: '48 g' },
+      { label: 'Case Size', value: '47 × 47 × 13.4 mm' },
+      { label: 'Bezel & Lens', value: 'Brushed Titanium · Solar Sapphire' },
+      { label: 'Display', value: '1.4" Transflective Sunlight MIP' },
+      { label: 'GNSS', value: 'Dual-Band L1+L5 + Barometer' },
+      { label: 'Water Rating', value: '10 ATM / 100 meters' },
+    ],
+    inBox: [
+      'RC-02 TRAIL PRO Watch',
+      'Olive Alpine Woven Nylon Strap',
+      'Braided USB-C Charging Puck',
+      'Trail Map Activation Guide',
+    ],
+    variants: [
+      {
+        id: 'alpine-olive',
+        name: 'Brushed Titanium / Alpine Olive',
+        swatchHex: '#9A9B94',
+        secondaryHex: '#596352',
+        image: '/images/watch-trail.jpg',
+      },
+      {
+        id: 'summit-obsidian',
+        name: 'Obsidian Titanium / Volt Keeper',
+        swatchHex: '#18191D',
+        secondaryHex: '#FF4D00',
+        image: '/images/hero-apex.jpg',
+      },
+    ],
+    sizes: ['S/M (135–180mm)', 'M/L (165–215mm)'],
+  },
+  {
+    id: 'rc-kit-straps',
+    slug: 'rc-kit-straps',
+    name: '22MM RACE STRAP DUO',
+    subtitle: 'Fluoroelastomer + Aero Nylon Set',
+    category: 'accessories',
+    badge: 'Kit',
+    price: 68,
+    weightGrams: 14,
+    description:
+      'Swap between water-shedding race fluoroelastomer and ultra-breathable 9g woven nylon in seconds with tool-free quick-release titanium pins.',
+    highlights: [
+      'Includes 1 Signal Fluoroelastomer + 1 Charcoal Aero Nylon strap',
+      '22mm universal quick-release compatibility (Apex, Pace, Trail)',
+      'Hypoallergenic bead-blasted titanium hardware',
+    ],
+    specs: [
+      { label: 'Width', value: '22 mm quick-release' },
+      { label: 'Weight', value: '9 g (Nylon) / 18 g (Fluoro)' },
+      { label: 'Hardware', value: 'Grade 5 Titanium clasp' },
+    ],
+    inBox: [
+      '22mm Perforated Signal Orange Strap',
+      '22mm Charcoal Aero Nylon Loop',
+      'Spare Titanium Spring Bars',
+    ],
+    variants: [
+      {
+        id: 'signal-charcoal',
+        name: 'Signal Orange + Charcoal',
+        swatchHex: '#FF4D00',
+        secondaryHex: '#23252A',
+        image: '/images/accessories-kit.jpg',
+      },
+    ],
+    sizes: ['Standard (135–215mm)'],
+  },
+  {
+    id: 'rc-pod-hr',
+    slug: 'rc-pod-hr',
+    name: 'RC-POD BIOMETRIC HR',
+    subtitle: 'Chest ECG & Running Dynamics Sensor',
+    category: 'accessories',
+    price: 89,
+    weightGrams: 14,
+    batteryHours: '300 hrs',
+    description:
+      'Clinical-grade ECG heart rate accuracy plus vertical oscillation, ground contact time, and left/right stride balance. Broadcasts over dual BLE & ANT+.',
+    highlights: [
+      'Sub-millisecond ECG heart rate tracking during hard intervals',
+      'Captures cadence, vertical ratio & ground-contact balance',
+      'Washable anti-chafe soft chest strap included',
+    ],
+    specs: [
+      { label: 'Weight', value: '14 g (pod) / 42 g (with strap)' },
+      { label: 'Connectivity', value: '3× Bluetooth LE + ANT+' },
+      { label: 'Battery', value: 'CR2032 (300 hours active)' },
+    ],
+    inBox: [
+      'RC-POD Sensor Module',
+      'Soft-Weave Conductive Chest Strap',
+      'CR2032 Battery (pre-installed)',
+    ],
+    variants: [
+      {
+        id: 'matte-black',
+        name: 'Matte Black Pod',
+        swatchHex: '#151618',
+        image: '/images/accessories-kit.jpg',
+      },
+    ],
+    sizes: ['M/L Chest (68–105cm)'],
+  },
+];
+
+export const COMPARISON_ROWS = [
+  { label: 'Case Weight', key: 'weight' },
+  { label: 'Case Material', key: 'material' },
+  { label: 'Display', key: 'display' },
+  { label: 'GPS Battery', key: 'battery' },
+  { label: 'Satellite System', key: 'gnss' },
+  { label: 'Offline Topo Maps', key: 'maps' },
+  { label: 'Water Resistance', key: 'water' },
+] as const;
+
+export const COMPARISON_SPECS: Record<
+  string,
+  Record<(typeof COMPARISON_ROWS)[number]['key'], string>
+> = {
+  'rc-01-pace': {
+    weight: '34 g',
+    material: 'Carbon Composite',
+    display: '1.2" AMOLED',
+    battery: '32 hrs GPS',
+    gnss: 'Multi-GNSS',
+    maps: 'Breadcrumb Route',
+    water: '5 ATM (50m)',
+  },
+  'rc-01-apex': {
+    weight: '39 g',
+    material: 'Grade 5 Titanium + Sapphire',
+    display: '1.3" LTPO AMOLED',
+    battery: '45 hrs GPS',
+    gnss: 'Dual-Band L1+L5',
+    maps: 'Regional Contour',
+    water: '10 ATM (100m)',
+  },
+  'rc-02-trail': {
+    weight: '48 g',
+    material: 'Titanium + Solar Sapphire',
+    display: '1.4" Transflective MIP',
+    battery: '90 hrs GPS',
+    gnss: 'Dual-Band L1+L5 + Baro',
+    maps: 'Global Full Topo',
+    water: '10 ATM (100m)',
+  },
+};
