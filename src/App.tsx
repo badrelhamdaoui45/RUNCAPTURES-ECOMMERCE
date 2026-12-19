@@ -8,7 +8,7 @@ import { Hero } from './components/Hero';
 import { Navbar } from './components/Navbar';
 import { type CategoryFilter, ProductCatalog } from './components/ProductCatalog';
 import { ProductDetailModal } from './components/ProductDetailModal';
-import { VisitUsSection } from './components/VisitUsSection';
+import { WatchFilmSection } from './components/WatchFilmSection';
 import { PRODUCTS } from './data/products';
 import type { CartItem, Product, WatchVariant } from './types';
 
@@ -142,6 +142,23 @@ export function App() {
           onAddToCart={handleAddToCart}
         />
 
+        <WatchFilmSection
+          featuredWatch={featuredWatch}
+          onQuickAddFeatured={() =>
+            handleAddToCart(
+              featuredWatch,
+              featuredWatch.variants[0],
+              featuredWatch.sizes[0]
+            )
+          }
+          onInspectFeatured={() =>
+            setDetailState({
+              product: featuredWatch,
+              variant: featuredWatch.variants[0],
+            })
+          }
+        />
+
         <EditorialBanner />
 
         <ComparisonSection
@@ -150,8 +167,6 @@ export function App() {
             handleAddToCart(watch, watch.variants[0], watch.sizes[0])
           }
         />
-
-        <VisitUsSection />
       </main>
 
       <Footer />

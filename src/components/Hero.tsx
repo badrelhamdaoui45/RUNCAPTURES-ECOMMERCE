@@ -1,4 +1,4 @@
-import { ArrowRight, Compass, Gauge, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Compass, Gauge, Play, ShieldCheck } from 'lucide-react';
 import type { Product } from '../types';
 
 interface HeroProps {
@@ -50,6 +50,14 @@ export function Hero({
             >
               Explore Specs
             </button>
+
+            <a
+              href="#film"
+              className="inline-flex items-center gap-2 rounded-full border border-black/12 bg-transparent px-5 py-3.5 text-sm font-semibold text-[#0B0C0E] transition-colors hover:bg-white"
+            >
+              <Play className="h-3.5 w-3.5 fill-[#FF4D00] text-[#FF4D00]" />
+              Watch Film
+            </a>
           </div>
 
           {/* Minimal telemetry strip */}
